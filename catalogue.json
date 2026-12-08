@@ -275,9 +275,12 @@
    "slug": "n-01-strategy-capabilities-value-streams-and-resources",
    "title": "Strategy: capabilities, value streams and resources",
    "start": [
-    "protea-strategy.xlsx"
+    "protea-strategy.xlsx",
+    "n-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-01-answers.xlsx"
+   ],
    "produces": "The strategy layer",
    "phase": 3
   },
@@ -287,9 +290,12 @@
    "slug": "n-02-business-layer-actors-processes-and-services",
    "title": "Business layer: actors, processes and services",
    "start": [
-    "protea-business.xlsx"
+    "protea-business.xlsx",
+    "n-02-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-02-answers.xlsx"
+   ],
    "produces": "The business layer",
    "phase": 3
   },
@@ -299,9 +305,12 @@
    "slug": "n-03-application-layer-components-interfaces-and-data",
    "title": "Application layer: components, interfaces and data",
    "start": [
-    "protea-applications.xlsx"
+    "protea-applications.xlsx",
+    "n-03-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-03-answers.xlsx"
+   ],
    "produces": "The application layer",
    "phase": 3
   },
@@ -311,9 +320,12 @@
    "slug": "n-04-technology-layer-nodes-platforms-and-networks",
    "title": "Technology layer: nodes, platforms and networks",
    "start": [
-    "protea-technology.xlsx"
+    "protea-technology.xlsx",
+    "n-04-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-04-answers.xlsx"
+   ],
    "produces": "The technology layer",
    "phase": 3
   },
@@ -323,9 +335,12 @@
    "slug": "n-05-motivation-drivers-goals-principles-and-requirements",
    "title": "Motivation: drivers, goals, principles and requirements",
    "start": [
-    "protea-motivation.xlsx"
+    "protea-motivation.xlsx",
+    "n-05-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-05-answers.xlsx"
+   ],
    "produces": "The motivation layer",
    "phase": 3
   },
@@ -335,9 +350,12 @@
    "slug": "n-06-implementation-and-migration-work-packages-and-plateaus",
    "title": "Implementation and migration: work packages and plateaus",
    "start": [
-    "protea-workpackages.xlsx"
+    "protea-workpackages.xlsx",
+    "n-06-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "n-06-answers.xlsx"
+   ],
    "produces": "Work packages and plateaus",
    "phase": 3
   },
@@ -347,9 +365,12 @@
    "slug": "a-01-model-the-claims-domain-as-is",
    "title": "Model the claims domain as-is",
    "start": [
-    "protea-claims-asis.xlsx"
+    "protea-claims-asis.xlsx",
+    "a-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "a-01-answers.xlsx"
+   ],
    "produces": "The claims domain as it is",
    "phase": 4
   },
@@ -359,9 +380,12 @@
    "slug": "a-02-relationships-and-what-the-metamodel-allows",
    "title": "Relationships and what the metamodel allows",
    "start": [
-    "bad-rows.xlsx"
+    "bad-rows.xlsx",
+    "a-02-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "a-02-answers.xlsx"
+   ],
    "produces": "Rejected rows understood and fixed",
    "phase": 4
   },
@@ -380,8 +404,12 @@
    "path": "architect",
    "slug": "a-04-design-the-target-as-a-child-model",
    "title": "Design the target as a child model",
-   "start": [],
-   "answers": [],
+   "start": [
+    "a-04-questions.xlsx"
+   ],
+   "answers": [
+    "a-04-answers.xlsx"
+   ],
    "produces": "A target model linked to today's",
    "phase": 4
   },
@@ -390,8 +418,12 @@
    "path": "architect",
    "slug": "a-05-compare-current-and-target",
    "title": "Compare current and target",
-   "start": [],
-   "answers": [],
+   "start": [
+    "a-05-questions.xlsx"
+   ],
+   "answers": [
+    "a-05-answers.xlsx"
+   ],
    "produces": "The differences between two states",
    "phase": 4
   },
@@ -411,9 +443,12 @@
    "slug": "a-07-trace-requirements-and-principles",
    "title": "Trace requirements and principles",
    "start": [
-    "protea-requirements.xlsx"
+    "protea-requirements.xlsx",
+    "a-07-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "a-07-answers.xlsx"
+   ],
    "produces": "A traceability view",
    "phase": 4
   },
@@ -423,9 +458,12 @@
    "slug": "a-08-run-a-health-check",
    "title": "Run a health check",
    "start": [
-    "protea-messy.xlsx"
+    "protea-messy.xlsx",
+    "a-08-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "a-08-answers.xlsx"
+   ],
    "produces": "Orphans and broken links found and fixed",
    "phase": 4
   },
@@ -574,8 +612,12 @@
    "path": "portfolio",
    "slug": "r-02-lifecycle-cost-and-hosting",
    "title": "Lifecycle, cost and hosting",
-   "start": [],
-   "answers": [],
+   "start": [
+    "r-02-questions.xlsx"
+   ],
+   "answers": [
+    "r-02-answers.xlsx"
+   ],
    "produces": "SR-01 read and checked",
    "phase": 6
   },
@@ -584,8 +626,12 @@
    "path": "portfolio",
    "slug": "r-03-functional-and-technical-fit-the-time-quadrant",
    "title": "Functional and technical fit: the TIME quadrant",
-   "start": [],
-   "answers": [],
+   "start": [
+    "r-03-questions.xlsx"
+   ],
+   "answers": [
+    "r-03-answers.xlsx"
+   ],
    "produces": "SR-18 read and checked",
    "phase": 6
   },
@@ -594,8 +640,12 @@
    "path": "portfolio",
    "slug": "r-04-criticality-against-technical-health",
    "title": "Criticality against technical health",
-   "start": [],
-   "answers": [],
+   "start": [
+    "r-04-questions.xlsx"
+   ],
+   "answers": [
+    "r-04-answers.xlsx"
+   ],
    "produces": "SR-19 read and checked",
    "phase": 6
   },
@@ -605,9 +655,12 @@
    "slug": "r-05-overlaps-by-capability",
    "title": "Overlaps by capability",
    "start": [
-    "protea-capabilities.xlsx"
+    "protea-capabilities.xlsx",
+    "r-05-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "r-05-answers.xlsx"
+   ],
    "produces": "SR-25 and the rationalisation candidates",
    "phase": 6
   },
@@ -637,9 +690,12 @@
    "slug": "t-01-technology-portfolio-and-lifecycle",
    "title": "Technology portfolio and lifecycle",
    "start": [
-    "protea-technology.xlsx"
+    "protea-technology.xlsx",
+    "t-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "t-01-answers.xlsx"
+   ],
    "produces": "The technology portfolio",
    "phase": 6
   },
@@ -681,9 +737,12 @@
    "slug": "b-02-capability-map",
    "title": "Capability map",
    "start": [
-    "protea-capabilities.xlsx"
+    "protea-capabilities.xlsx",
+    "b-02-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "b-02-answers.xlsx"
+   ],
    "produces": "A capability map",
    "phase": 7
   },
@@ -693,9 +752,12 @@
    "slug": "b-03-capability-maturity-heat-map",
    "title": "Capability maturity heat map",
    "start": [
-    "protea-maturity.xlsx"
+    "protea-maturity.xlsx",
+    "b-03-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "b-03-answers.xlsx"
+   ],
    "produces": "A maturity heat map",
    "phase": 7
   },
@@ -737,9 +799,12 @@
    "slug": "d-01-data-entities-and-ownership",
    "title": "Data entities and ownership",
    "start": [
-    "protea-data.xlsx"
+    "protea-data.xlsx",
+    "d-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "d-01-answers.xlsx"
+   ],
    "produces": "A data catalogue with owners",
    "phase": 7
   },
@@ -748,8 +813,12 @@
    "path": "data",
    "slug": "d-02-data-flows-and-lineage",
    "title": "Data flows and lineage",
-   "start": [],
-   "answers": [],
+   "start": [
+    "d-02-questions.xlsx"
+   ],
+   "answers": [
+    "d-02-answers.xlsx"
+   ],
    "produces": "A data flow view",
    "phase": 7
   },
@@ -769,9 +838,12 @@
    "slug": "k-01-risks-threats-and-controls",
    "title": "Risks, threats and controls",
    "start": [
-    "protea-risks.xlsx"
+    "protea-risks.xlsx",
+    "k-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "k-01-answers.xlsx"
+   ],
    "produces": "Controls against risks",
    "phase": 8
   },
@@ -1007,8 +1079,12 @@
    "path": "executive",
    "slug": "e-01-read-the-dashboards",
    "title": "Read the dashboards",
-   "start": [],
-   "answers": [],
+   "start": [
+    "e-01-questions.xlsx"
+   ],
+   "answers": [
+    "e-01-answers.xlsx"
+   ],
    "produces": "The CIO, CFO, portfolio and board dashboards read",
    "phase": 10
   },
@@ -1017,8 +1093,12 @@
    "path": "executive",
    "slug": "e-02-follow-a-decision-from-strategy-to-delivery",
    "title": "Follow a decision from strategy to delivery",
-   "start": [],
-   "answers": [],
+   "start": [
+    "e-02-questions.xlsx"
+   ],
+   "answers": [
+    "e-02-answers.xlsx"
+   ],
    "produces": "A decision traced end to end",
    "phase": 10
   },
@@ -1028,9 +1108,12 @@
    "slug": "c-01-acquisition-due-diligence-two-estates-one-target",
    "title": "Acquisition due diligence: two estates, one target",
    "start": [
-    "acquired-insurer.xlsx"
+    "acquired-insurer.xlsx",
+    "c-01-questions.xlsx"
    ],
-   "answers": [],
+   "answers": [
+    "c-01-answers.xlsx"
+   ],
    "produces": "Two current states, the overlaps and a combined target",
    "phase": 10
   },
