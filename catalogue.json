@@ -221,8 +221,10 @@
    "start": [
     "f-04-questions.xlsx"
    ],
-   "answers": [],
-   "produces": "Five questions answered",
+   "answers": [
+    "f-04-answers.xlsx"
+   ],
+   "produces": "Six questions answered",
    "phase": 2
   },
   {
@@ -233,8 +235,10 @@
    "start": [
     "f-05-questions.xlsx"
    ],
-   "answers": [],
-   "produces": "Three views explained",
+   "answers": [
+    "f-05-answers.xlsx"
+   ],
+   "produces": "Four questions answered from three views",
    "phase": 2
   },
   {
@@ -245,8 +249,10 @@
    "start": [
     "f-06-questions.xlsx"
    ],
-   "answers": [],
-   "produces": "Three reports read",
+   "answers": [
+    "f-06-answers.xlsx"
+   ],
+   "produces": "Four questions answered from two reports",
    "phase": 2
   },
   {
@@ -257,8 +263,10 @@
    "start": [
     "f-07-questions.xlsx"
    ],
-   "answers": [],
-   "produces": "AI answers checked against the model",
+   "answers": [
+    "f-07-answers.xlsx"
+   ],
+   "produces": "Four AI answers checked against the model",
    "phase": 2
   },
   {

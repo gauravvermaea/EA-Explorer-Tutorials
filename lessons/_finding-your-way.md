@@ -1,4 +1,7 @@
-## Finding your way
+---
+title: Finding your way
+summary: How to find a screen, search, and get help.
+---
 
 Every tutorial starts here. Read it once; come back when you are stuck.
 
