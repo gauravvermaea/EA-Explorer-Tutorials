@@ -1,0 +1,16 @@
+### X-01: reading EA Explorer through its API (VS Code REST Client, or any .http runner)
+### Put your address and your token below. Never commit a file with a real token in it.
+@eax = https://localhost
+@token = eaxt_your_token_here
+
+### Who am I?
+GET {{eax}}/api/v1/me
+Authorization: Bearer {{token}}
+
+### The models I can see, narrowed by name
+GET {{eax}}/api/v1/models?search=Protea
+Authorization: Bearer {{token}}
+
+### The form of an entity type in one model (put the model's id in)
+GET {{eax}}/api/v1/models/MODEL_ID/forms/ApplicationComponent
+Authorization: Bearer {{token}}

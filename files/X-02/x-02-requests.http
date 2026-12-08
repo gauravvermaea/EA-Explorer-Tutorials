@@ -1,0 +1,10 @@
+### X-02: writing to EA Explorer through its API
+@eax = https://localhost
+@token = eaxt_your_token_here
+
+### Add an application to a model: it is your uncommitted change until committed
+POST {{eax}}/api/v1/models/MODEL_ID/content/entities
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"entity_type": "ApplicationComponent", "name": "Claims Chatbot", "description": "Answers questions on a claim, day and night"}
