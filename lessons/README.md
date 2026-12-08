@@ -5,6 +5,10 @@ A tutorial is ready, and shows on the EA Explorer website, when its file is here
 
 ## How a lesson is written
 
+A lesson is steps to read and follow, not pictures: the reader works it out on the screen in front of them. Every
+lesson starts with `_finding-your-way.md` (how to find a screen, search, get help), added by the website and the
+workbook: do not repeat it in a lesson.
+
 ```
 ---
 id: F-03
@@ -21,7 +25,7 @@ One or two sentences: the result, in the reader's words.
 
 ## Steps
 1. One action per step, naming the screen and the button in bold: **Import and export**.
-2. Link a How do I page where it shows the screen: [[load-data-from-excel]].
+2. Say what the reader sees, so they know they are in the right place: "A preview lists the new rows."
 
 ## Check your work
 What the reader should see, and the answer file to compare with.
@@ -35,5 +39,6 @@ The next tutorial in the path, and where to read more.
 
 - Plain words, one idea per sentence; the reader is doing it as they read.
 - `[[name]]` links a page of the EA Explorer website by its file name (a How do I page, a concept, a guide).
-- No pictures of your own: link the How do I page, whose pictures are taken from each release.
+- No pictures: say which screen, which tab and which button, in bold, in the order the reader meets them. Link a How
+  do I page only for reading more, never in place of a step.
 - Nothing copied from TOGAF or The Open Group.
