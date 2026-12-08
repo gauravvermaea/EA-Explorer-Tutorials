@@ -1,0 +1,1064 @@
+{
+ "about": "The EA Explorer tutorials: 14 paths, 80 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
+ "phases": {
+  "1": "The overall structure: this catalogue, the repository and the Tutorials section of the website",
+  "2": "Foundation",
+  "3": "ArchiMate in EA Explorer",
+  "4": "Architect",
+  "5": "Project lead and the TOGAF ADM",
+  "6": "Portfolio and rationalisation, Technology",
+  "7": "Business and strategy, Data",
+  "8": "Risk and compliance, Model administrator",
+  "9": "System administrator, Developer",
+  "10": "Executive, Capstones, and a review of all 80"
+ },
+ "paths": [
+  {
+   "id": "foundation",
+   "letter": "F",
+   "title": "Foundation",
+   "for": "Everyone new to EA Explorer",
+   "roles": [
+    "user",
+    "executive",
+    "project-admin",
+    "model-admin",
+    "system-admin",
+    "developer"
+   ],
+   "summary": "Install EA Explorer or Lite, load the Protea Insurance starter model from Excel, and learn to find, read and report on a model.",
+   "phase": 2
+  },
+  {
+   "id": "archimate",
+   "letter": "N",
+   "title": "ArchiMate in EA Explorer",
+   "for": "Architects and analysts",
+   "roles": [
+    "user",
+    "industry-modeller"
+   ],
+   "summary": "The ArchiMate 4 layers as EA Explorer holds them: strategy, business, application, technology, motivation, implementation and migration.",
+   "phase": 3
+  },
+  {
+   "id": "architect",
+   "letter": "A",
+   "title": "Architect",
+   "for": "Practising architects",
+   "roles": [
+    "user"
+   ],
+   "summary": "Model a domain as-is, build the core views, design the target, find the gaps and turn them into work packages, trace and check quality.",
+   "phase": 4
+  },
+  {
+   "id": "project-lead",
+   "letter": "P",
+   "title": "Project lead and the TOGAF ADM",
+   "for": "Architecture office and project leads",
+   "roles": [
+    "project-admin",
+    "user"
+   ],
+   "summary": "Run an architecture project phase by phase: templates, stakeholders, Preliminary to Phase H, requirements, sprints, sign-off and the report.",
+   "phase": 5
+  },
+  {
+   "id": "portfolio",
+   "letter": "R",
+   "title": "Portfolio and rationalisation",
+   "for": "Portfolio managers and architects",
+   "roles": [
+    "user",
+    "executive"
+   ],
+   "summary": "Load the application portfolio, assess fit, health and overlap, decide what to keep, invest in, migrate or retire, and build the board pack.",
+   "phase": 6
+  },
+  {
+   "id": "technology",
+   "letter": "T",
+   "title": "Technology",
+   "for": "Technology and infrastructure architects",
+   "roles": [
+    "user"
+   ],
+   "summary": "The technology portfolio and its lifecycle, cloud migration in waves, standards and a refresh roadmap.",
+   "phase": 6
+  },
+  {
+   "id": "business",
+   "letter": "B",
+   "title": "Business and strategy",
+   "for": "Business and strategy architects",
+   "roles": [
+    "user",
+    "executive"
+   ],
+   "summary": "Business model canvas, capability maps and maturity, value streams and journeys, operating models and digital transformation.",
+   "phase": 7
+  },
+  {
+   "id": "data",
+   "letter": "D",
+   "title": "Data",
+   "for": "Data architects and data owners",
+   "roles": [
+    "user",
+    "developer"
+   ],
+   "summary": "Data entities and their owners, flows and lineage, quality, the catalogue and privacy.",
+   "phase": 7
+  },
+  {
+   "id": "risk",
+   "letter": "K",
+   "title": "Risk and compliance",
+   "for": "Risk, security and compliance architects",
+   "roles": [
+    "user"
+   ],
+   "summary": "Risks, threats and controls, a regulation's obligations as requirements, and the compliance gap report.",
+   "phase": 8
+  },
+  {
+   "id": "model-admin",
+   "letter": "M",
+   "title": "Model administrator",
+   "for": "Model administrators",
+   "roles": [
+    "model-admin"
+   ],
+   "summary": "Extend the metamodel, bring data in through deliveries, fix and undo loads, publish and version models, use industry packs.",
+   "phase": 8
+  },
+  {
+   "id": "system-admin",
+   "letter": "S",
+   "title": "System administrator",
+   "for": "System administrators",
+   "roles": [
+    "system-admin"
+   ],
+   "summary": "Install and size EA Explorer, manage people and access, back up and restore, upgrade and roll back, diagnose, and look after Lite.",
+   "phase": 9
+  },
+  {
+   "id": "developer",
+   "letter": "X",
+   "title": "Developer",
+   "for": "Developers and platform developers",
+   "roles": [
+    "developer",
+    "platform-developer"
+   ],
+   "summary": "The API, syncing from other systems, MCP with Claude, Superset reports and building an industry pack.",
+   "phase": 9
+  },
+  {
+   "id": "executive",
+   "letter": "E",
+   "title": "Executive",
+   "for": "Executives and sponsors",
+   "roles": [
+    "executive"
+   ],
+   "summary": "Read the dashboards and follow a decision from strategy to delivery.",
+   "phase": 10
+  },
+  {
+   "id": "capstones",
+   "letter": "C",
+   "title": "Capstones",
+   "for": "Anyone who has finished a path",
+   "roles": [
+    "user",
+    "project-admin"
+   ],
+   "summary": "Four end-to-end exercises that bring the paths together on a fresh copy of the Protea data.",
+   "phase": 10
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "F-01",
+   "path": "foundation",
+   "slug": "f-01-install-ea-explorer-lite",
+   "title": "Install EA Explorer Lite",
+   "start": [],
+   "answers": [],
+   "produces": "A running EA Explorer Lite",
+   "phase": 2
+  },
+  {
+   "id": "F-02",
+   "path": "foundation",
+   "slug": "f-02-sign-in-to-a-full-installation-and-find-your-way",
+   "title": "Sign in to a full installation and find your way",
+   "start": [],
+   "answers": [],
+   "produces": "Your way around the screens and the help",
+   "phase": 2
+  },
+  {
+   "id": "F-03",
+   "path": "foundation",
+   "slug": "f-03-import-your-first-model-from-excel",
+   "title": "Import your first model from Excel",
+   "start": [
+    "protea-starter.xlsx"
+   ],
+   "answers": [],
+   "produces": "The Protea model loaded",
+   "phase": 2
+  },
+  {
+   "id": "F-04",
+   "path": "foundation",
+   "slug": "f-04-search-and-navigate-a-model",
+   "title": "Search and navigate a model",
+   "start": [
+    "f-04-questions.xlsx"
+   ],
+   "answers": [],
+   "produces": "Five questions answered",
+   "phase": 2
+  },
+  {
+   "id": "F-05",
+   "path": "foundation",
+   "slug": "f-05-read-a-view",
+   "title": "Read a view",
+   "start": [
+    "f-05-questions.xlsx"
+   ],
+   "answers": [],
+   "produces": "Three views explained",
+   "phase": 2
+  },
+  {
+   "id": "F-06",
+   "path": "foundation",
+   "slug": "f-06-run-your-first-reports",
+   "title": "Run your first reports",
+   "start": [
+    "f-06-questions.xlsx"
+   ],
+   "answers": [],
+   "produces": "Three reports read",
+   "phase": 2
+  },
+  {
+   "id": "F-07",
+   "path": "foundation",
+   "slug": "f-07-ask-the-ai-about-a-model",
+   "title": "Ask the AI about a model",
+   "start": [
+    "f-07-questions.xlsx"
+   ],
+   "answers": [],
+   "produces": "AI answers checked against the model",
+   "phase": 2
+  },
+  {
+   "id": "N-01",
+   "path": "archimate",
+   "slug": "n-01-strategy-capabilities-value-streams-and-resources",
+   "title": "Strategy: capabilities, value streams and resources",
+   "start": [
+    "protea-strategy.xlsx"
+   ],
+   "answers": [],
+   "produces": "The strategy layer",
+   "phase": 3
+  },
+  {
+   "id": "N-02",
+   "path": "archimate",
+   "slug": "n-02-business-layer-actors-processes-and-services",
+   "title": "Business layer: actors, processes and services",
+   "start": [
+    "protea-business.xlsx"
+   ],
+   "answers": [],
+   "produces": "The business layer",
+   "phase": 3
+  },
+  {
+   "id": "N-03",
+   "path": "archimate",
+   "slug": "n-03-application-layer-components-interfaces-and-data",
+   "title": "Application layer: components, interfaces and data",
+   "start": [
+    "protea-applications.xlsx"
+   ],
+   "answers": [],
+   "produces": "The application layer",
+   "phase": 3
+  },
+  {
+   "id": "N-04",
+   "path": "archimate",
+   "slug": "n-04-technology-layer-nodes-platforms-and-networks",
+   "title": "Technology layer: nodes, platforms and networks",
+   "start": [
+    "protea-technology.xlsx"
+   ],
+   "answers": [],
+   "produces": "The technology layer",
+   "phase": 3
+  },
+  {
+   "id": "N-05",
+   "path": "archimate",
+   "slug": "n-05-motivation-drivers-goals-principles-and-requirements",
+   "title": "Motivation: drivers, goals, principles and requirements",
+   "start": [
+    "protea-motivation.xlsx"
+   ],
+   "answers": [],
+   "produces": "The motivation layer",
+   "phase": 3
+  },
+  {
+   "id": "N-06",
+   "path": "archimate",
+   "slug": "n-06-implementation-and-migration-work-packages-and-plateaus",
+   "title": "Implementation and migration: work packages and plateaus",
+   "start": [
+    "protea-workpackages.xlsx"
+   ],
+   "answers": [],
+   "produces": "Work packages and plateaus",
+   "phase": 3
+  },
+  {
+   "id": "A-01",
+   "path": "architect",
+   "slug": "a-01-model-the-claims-domain-as-is",
+   "title": "Model the claims domain as-is",
+   "start": [
+    "protea-claims-asis.xlsx"
+   ],
+   "answers": [],
+   "produces": "The claims domain as it is",
+   "phase": 4
+  },
+  {
+   "id": "A-02",
+   "path": "architect",
+   "slug": "a-02-relationships-and-what-the-metamodel-allows",
+   "title": "Relationships and what the metamodel allows",
+   "start": [
+    "bad-rows.xlsx"
+   ],
+   "answers": [],
+   "produces": "Rejected rows understood and fixed",
+   "phase": 4
+  },
+  {
+   "id": "A-03",
+   "path": "architect",
+   "slug": "a-03-build-the-core-views",
+   "title": "Build the core views",
+   "start": [],
+   "answers": [],
+   "produces": "Structure, cooperation, usage and layered views",
+   "phase": 4
+  },
+  {
+   "id": "A-04",
+   "path": "architect",
+   "slug": "a-04-design-the-target-as-a-child-model",
+   "title": "Design the target as a child model",
+   "start": [],
+   "answers": [],
+   "produces": "A target model linked to today's",
+   "phase": 4
+  },
+  {
+   "id": "A-05",
+   "path": "architect",
+   "slug": "a-05-compare-current-and-target",
+   "title": "Compare current and target",
+   "start": [],
+   "answers": [],
+   "produces": "The differences between two states",
+   "phase": 4
+  },
+  {
+   "id": "A-06",
+   "path": "architect",
+   "slug": "a-06-gap-analysis-to-work-packages",
+   "title": "Gap analysis to work packages",
+   "start": [],
+   "answers": [],
+   "produces": "A gap view and work packages",
+   "phase": 4
+  },
+  {
+   "id": "A-07",
+   "path": "architect",
+   "slug": "a-07-trace-requirements-and-principles",
+   "title": "Trace requirements and principles",
+   "start": [
+    "protea-requirements.xlsx"
+   ],
+   "answers": [],
+   "produces": "A traceability view",
+   "phase": 4
+  },
+  {
+   "id": "A-08",
+   "path": "architect",
+   "slug": "a-08-run-a-health-check",
+   "title": "Run a health check",
+   "start": [
+    "protea-messy.xlsx"
+   ],
+   "answers": [],
+   "produces": "Orphans and broken links found and fixed",
+   "phase": 4
+  },
+  {
+   "id": "P-01",
+   "path": "project-lead",
+   "slug": "p-01-choose-and-tailor-a-project-template",
+   "title": "Choose and tailor a project template",
+   "start": [],
+   "answers": [],
+   "produces": "A tailored project",
+   "phase": 5
+  },
+  {
+   "id": "P-02",
+   "path": "project-lead",
+   "slug": "p-02-stakeholders-concerns-power-and-interest",
+   "title": "Stakeholders, concerns, power and interest",
+   "start": [
+    "protea-stakeholders.xlsx"
+   ],
+   "answers": [],
+   "produces": "A stakeholder map and its viewpoints",
+   "phase": 5
+  },
+  {
+   "id": "P-03",
+   "path": "project-lead",
+   "slug": "p-03-preliminary-principles-governance-and-the-tailored-framework",
+   "title": "Preliminary: principles, governance and the tailored framework",
+   "start": [
+    "protea-principles.xlsx"
+   ],
+   "answers": [],
+   "produces": "The Preliminary deliverables",
+   "phase": 5
+  },
+  {
+   "id": "P-04",
+   "path": "project-lead",
+   "slug": "p-04-phase-a-vision-scope-and-the-statement-of-architecture-work",
+   "title": "Phase A: vision, scope and the statement of architecture work",
+   "start": [],
+   "answers": [],
+   "produces": "The Architecture Vision",
+   "phase": 5
+  },
+  {
+   "id": "P-05",
+   "path": "project-lead",
+   "slug": "p-05-phase-b-business-architecture",
+   "title": "Phase B: business architecture",
+   "start": [],
+   "answers": [],
+   "produces": "The business architecture",
+   "phase": 5
+  },
+  {
+   "id": "P-06",
+   "path": "project-lead",
+   "slug": "p-06-phase-c-data-and-application-architecture",
+   "title": "Phase C: data and application architecture",
+   "start": [],
+   "answers": [],
+   "produces": "The data and application architecture",
+   "phase": 5
+  },
+  {
+   "id": "P-07",
+   "path": "project-lead",
+   "slug": "p-07-phase-d-technology-architecture",
+   "title": "Phase D: technology architecture",
+   "start": [],
+   "answers": [],
+   "produces": "The technology architecture",
+   "phase": 5
+  },
+  {
+   "id": "P-08",
+   "path": "project-lead",
+   "slug": "p-08-phases-e-and-f-opportunities-and-migration-planning",
+   "title": "Phases E and F: opportunities and migration planning",
+   "start": [],
+   "answers": [],
+   "produces": "Work packages, transition states and the roadmap",
+   "phase": 5
+  },
+  {
+   "id": "P-09",
+   "path": "project-lead",
+   "slug": "p-09-phases-g-and-h-implementation-governance-and-change",
+   "title": "Phases G and H: implementation governance and change",
+   "start": [],
+   "answers": [],
+   "produces": "Compliance reviews and change requests",
+   "phase": 5
+  },
+  {
+   "id": "P-10",
+   "path": "project-lead",
+   "slug": "p-10-requirements-management-across-the-phases",
+   "title": "Requirements management across the phases",
+   "start": [
+    "protea-requirements.xlsx"
+   ],
+   "answers": [],
+   "produces": "Requirements traced through the phases",
+   "phase": 5
+  },
+  {
+   "id": "P-11",
+   "path": "project-lead",
+   "slug": "p-11-agile-architecture-in-sprints",
+   "title": "Agile architecture in sprints",
+   "start": [
+    "protea-backlog.xlsx"
+   ],
+   "answers": [],
+   "produces": "Two sprints run",
+   "phase": 5
+  },
+  {
+   "id": "P-12",
+   "path": "project-lead",
+   "slug": "p-12-reviews-sign-off-and-the-project-report",
+   "title": "Reviews, sign-off and the project report",
+   "start": [],
+   "answers": [],
+   "produces": "A signed-off report as PDF and PowerPoint",
+   "phase": 5
+  },
+  {
+   "id": "R-01",
+   "path": "portfolio",
+   "slug": "r-01-load-the-application-portfolio",
+   "title": "Load the application portfolio",
+   "start": [
+    "protea-portfolio.xlsx"
+   ],
+   "answers": [],
+   "produces": "The application inventory",
+   "phase": 6
+  },
+  {
+   "id": "R-02",
+   "path": "portfolio",
+   "slug": "r-02-lifecycle-cost-and-hosting",
+   "title": "Lifecycle, cost and hosting",
+   "start": [],
+   "answers": [],
+   "produces": "SR-01 read and checked",
+   "phase": 6
+  },
+  {
+   "id": "R-03",
+   "path": "portfolio",
+   "slug": "r-03-functional-and-technical-fit-the-time-quadrant",
+   "title": "Functional and technical fit: the TIME quadrant",
+   "start": [],
+   "answers": [],
+   "produces": "SR-18 read and checked",
+   "phase": 6
+  },
+  {
+   "id": "R-04",
+   "path": "portfolio",
+   "slug": "r-04-criticality-against-technical-health",
+   "title": "Criticality against technical health",
+   "start": [],
+   "answers": [],
+   "produces": "SR-19 read and checked",
+   "phase": 6
+  },
+  {
+   "id": "R-05",
+   "path": "portfolio",
+   "slug": "r-05-overlaps-by-capability",
+   "title": "Overlaps by capability",
+   "start": [
+    "protea-capabilities.xlsx"
+   ],
+   "answers": [],
+   "produces": "SR-25 and the rationalisation candidates",
+   "phase": 6
+  },
+  {
+   "id": "R-06",
+   "path": "portfolio",
+   "slug": "r-06-decide-keep-invest-migrate-or-retire-and-record-it",
+   "title": "Decide keep, invest, migrate or retire, and record it",
+   "start": [],
+   "answers": [],
+   "produces": "The target state with every decision",
+   "phase": 6
+  },
+  {
+   "id": "R-07",
+   "path": "portfolio",
+   "slug": "r-07-waves-roadmap-business-case-and-board-pack",
+   "title": "Waves, roadmap, business case and board pack",
+   "start": [],
+   "answers": [],
+   "produces": "A board pack",
+   "phase": 6
+  },
+  {
+   "id": "T-01",
+   "path": "technology",
+   "slug": "t-01-technology-portfolio-and-lifecycle",
+   "title": "Technology portfolio and lifecycle",
+   "start": [
+    "protea-technology.xlsx"
+   ],
+   "answers": [],
+   "produces": "The technology portfolio",
+   "phase": 6
+  },
+  {
+   "id": "T-02",
+   "path": "technology",
+   "slug": "t-02-cloud-migration-in-waves",
+   "title": "Cloud migration in waves",
+   "start": [],
+   "answers": [],
+   "produces": "Migration waves as transition states",
+   "phase": 6
+  },
+  {
+   "id": "T-03",
+   "path": "technology",
+   "slug": "t-03-standards-and-a-refresh-roadmap",
+   "title": "Standards and a refresh roadmap",
+   "start": [],
+   "answers": [],
+   "produces": "Standards and a refresh roadmap",
+   "phase": 6
+  },
+  {
+   "id": "B-01",
+   "path": "business",
+   "slug": "b-01-business-model-canvas-and-value-proposition",
+   "title": "Business model canvas and value proposition",
+   "start": [
+    "protea-bmc.xlsx"
+   ],
+   "answers": [],
+   "produces": "The canvas",
+   "phase": 7
+  },
+  {
+   "id": "B-02",
+   "path": "business",
+   "slug": "b-02-capability-map",
+   "title": "Capability map",
+   "start": [
+    "protea-capabilities.xlsx"
+   ],
+   "answers": [],
+   "produces": "A capability map",
+   "phase": 7
+  },
+  {
+   "id": "B-03",
+   "path": "business",
+   "slug": "b-03-capability-maturity-heat-map",
+   "title": "Capability maturity heat map",
+   "start": [
+    "protea-maturity.xlsx"
+   ],
+   "answers": [],
+   "produces": "A maturity heat map",
+   "phase": 7
+  },
+  {
+   "id": "B-04",
+   "path": "business",
+   "slug": "b-04-value-streams-and-customer-journeys",
+   "title": "Value streams and customer journeys",
+   "start": [
+    "protea-journeys.xlsx"
+   ],
+   "answers": [],
+   "produces": "A value stream view",
+   "phase": 7
+  },
+  {
+   "id": "B-05",
+   "path": "business",
+   "slug": "b-05-operating-model-current-target-and-the-gap-list",
+   "title": "Operating model: current, target and the gap list",
+   "start": [],
+   "answers": [],
+   "produces": "Two operating models and their gaps",
+   "phase": 7
+  },
+  {
+   "id": "B-06",
+   "path": "business",
+   "slug": "b-06-digital-transformation-from-the-business-model-to-platforms",
+   "title": "Digital transformation: from the business model to platforms",
+   "start": [],
+   "answers": [],
+   "produces": "A trace from business model to platforms",
+   "phase": 7
+  },
+  {
+   "id": "D-01",
+   "path": "data",
+   "slug": "d-01-data-entities-and-ownership",
+   "title": "Data entities and ownership",
+   "start": [
+    "protea-data.xlsx"
+   ],
+   "answers": [],
+   "produces": "A data catalogue with owners",
+   "phase": 7
+  },
+  {
+   "id": "D-02",
+   "path": "data",
+   "slug": "d-02-data-flows-and-lineage",
+   "title": "Data flows and lineage",
+   "start": [],
+   "answers": [],
+   "produces": "A data flow view",
+   "phase": 7
+  },
+  {
+   "id": "D-03",
+   "path": "data",
+   "slug": "d-03-quality-the-catalogue-and-privacy",
+   "title": "Quality, the catalogue and privacy",
+   "start": [],
+   "answers": [],
+   "produces": "Quality and privacy findings",
+   "phase": 7
+  },
+  {
+   "id": "K-01",
+   "path": "risk",
+   "slug": "k-01-risks-threats-and-controls",
+   "title": "Risks, threats and controls",
+   "start": [
+    "protea-risks.xlsx"
+   ],
+   "answers": [],
+   "produces": "Controls against risks",
+   "phase": 8
+  },
+  {
+   "id": "K-02",
+   "path": "risk",
+   "slug": "k-02-a-regulation-s-obligations-as-requirements",
+   "title": "A regulation's obligations as requirements",
+   "start": [
+    "obligations.xlsx"
+   ],
+   "answers": [],
+   "produces": "Obligations traced to requirements",
+   "phase": 8
+  },
+  {
+   "id": "K-03",
+   "path": "risk",
+   "slug": "k-03-the-compliance-gap-report",
+   "title": "The compliance gap report",
+   "start": [],
+   "answers": [],
+   "produces": "A compliance gap report",
+   "phase": 8
+  },
+  {
+   "id": "M-01",
+   "path": "model-admin",
+   "slug": "m-01-extend-the-metamodel-safely",
+   "title": "Extend the metamodel safely",
+   "start": [],
+   "answers": [],
+   "produces": "A new type and attribute",
+   "phase": 8
+  },
+  {
+   "id": "M-02",
+   "path": "model-admin",
+   "slug": "m-02-attributes-and-picklists",
+   "title": "Attributes and picklists",
+   "start": [],
+   "answers": [],
+   "produces": "Attributes with allowed values",
+   "phase": 8
+  },
+  {
+   "id": "M-03",
+   "path": "model-admin",
+   "slug": "m-03-delivery-sources-the-import-folder-accept-and-decline",
+   "title": "Delivery sources, the import folder, accept and decline",
+   "start": [
+    "delivery-applications.xlsx",
+    "delivery-capabilities.xlsx"
+   ],
+   "answers": [],
+   "produces": "Deliveries accepted and declined",
+   "phase": 8
+  },
+  {
+   "id": "M-04",
+   "path": "model-admin",
+   "slug": "m-04-fix-failed-rows-and-undo-a-load",
+   "title": "Fix failed rows and undo a load",
+   "start": [
+    "broken-load.xlsx"
+   ],
+   "answers": [],
+   "produces": "A clean load",
+   "phase": 8
+  },
+  {
+   "id": "M-05",
+   "path": "model-admin",
+   "slug": "m-05-publish-lock-and-version-models",
+   "title": "Publish, lock and version models",
+   "start": [],
+   "answers": [],
+   "produces": "A published version",
+   "phase": 8
+  },
+  {
+   "id": "M-06",
+   "path": "model-admin",
+   "slug": "m-06-the-library-and-industry-packs",
+   "title": "The library and industry packs",
+   "start": [],
+   "answers": [],
+   "produces": "A reference model from an industry pack",
+   "phase": 8
+  },
+  {
+   "id": "S-01",
+   "path": "system-admin",
+   "slug": "s-01-install-the-full-ea-explorer",
+   "title": "Install the full EA Explorer",
+   "start": [],
+   "answers": [],
+   "produces": "A running installation",
+   "phase": 9
+  },
+  {
+   "id": "S-02",
+   "path": "system-admin",
+   "slug": "s-02-sizing-and-sites",
+   "title": "Sizing and sites",
+   "start": [],
+   "answers": [],
+   "produces": "A sized installation",
+   "phase": 9
+  },
+  {
+   "id": "S-03",
+   "path": "system-admin",
+   "slug": "s-03-users-roles-and-access",
+   "title": "Users, roles and access",
+   "start": [
+    "users.xlsx"
+   ],
+   "answers": [],
+   "produces": "People with the right roles",
+   "phase": 9
+  },
+  {
+   "id": "S-04",
+   "path": "system-admin",
+   "slug": "s-04-back-up-restore-and-a-disaster-recovery-drill",
+   "title": "Back up, restore and a disaster recovery drill",
+   "start": [],
+   "answers": [],
+   "produces": "A restored installation",
+   "phase": 9
+  },
+  {
+   "id": "S-05",
+   "path": "system-admin",
+   "slug": "s-05-upgrade-and-roll-back",
+   "title": "Upgrade and roll back",
+   "start": [],
+   "answers": [],
+   "produces": "An upgraded installation",
+   "phase": 9
+  },
+  {
+   "id": "S-06",
+   "path": "system-admin",
+   "slug": "s-06-diagnose-and-self-test",
+   "title": "Diagnose and self-test",
+   "start": [],
+   "answers": [],
+   "produces": "A clean diagnosis",
+   "phase": 9
+  },
+  {
+   "id": "S-07",
+   "path": "system-admin",
+   "slug": "s-07-lite-backups-to-onedrive-or-github",
+   "title": "Lite: backups to OneDrive or GitHub",
+   "start": [],
+   "answers": [],
+   "produces": "Lite backed up off the computer",
+   "phase": 9
+  },
+  {
+   "id": "X-01",
+   "path": "developer",
+   "slug": "x-01-the-api-reading-models",
+   "title": "The API: reading models",
+   "start": [
+    "x-01-requests.http"
+   ],
+   "answers": [],
+   "produces": "Models read through the API",
+   "phase": 9
+  },
+  {
+   "id": "X-02",
+   "path": "developer",
+   "slug": "x-02-the-api-writing-and-importing",
+   "title": "The API: writing and importing",
+   "start": [
+    "x-02-requests.http"
+   ],
+   "answers": [],
+   "produces": "Content written through the API",
+   "phase": 9
+  },
+  {
+   "id": "X-03",
+   "path": "developer",
+   "slug": "x-03-sync-from-another-system",
+   "title": "Sync from another system",
+   "start": [
+    "cmdb-export.xlsx"
+   ],
+   "answers": [],
+   "produces": "An automated import",
+   "phase": 9
+  },
+  {
+   "id": "X-04",
+   "path": "developer",
+   "slug": "x-04-mcp-with-claude",
+   "title": "MCP with Claude",
+   "start": [],
+   "answers": [],
+   "produces": "Questions answered by an agent",
+   "phase": 9
+  },
+  {
+   "id": "X-05",
+   "path": "developer",
+   "slug": "x-05-build-a-superset-report",
+   "title": "Build a Superset report",
+   "start": [],
+   "answers": [],
+   "produces": "A new report",
+   "phase": 9
+  },
+  {
+   "id": "X-06",
+   "path": "developer",
+   "slug": "x-06-build-and-publish-an-industry-pack",
+   "title": "Build and publish an industry pack",
+   "start": [
+    "pack-template.zip"
+   ],
+   "answers": [],
+   "produces": "A pack on GitHub",
+   "phase": 9
+  },
+  {
+   "id": "E-01",
+   "path": "executive",
+   "slug": "e-01-read-the-dashboards",
+   "title": "Read the dashboards",
+   "start": [],
+   "answers": [],
+   "produces": "The CIO, CFO, portfolio and board dashboards read",
+   "phase": 10
+  },
+  {
+   "id": "E-02",
+   "path": "executive",
+   "slug": "e-02-follow-a-decision-from-strategy-to-delivery",
+   "title": "Follow a decision from strategy to delivery",
+   "start": [],
+   "answers": [],
+   "produces": "A decision traced end to end",
+   "phase": 10
+  },
+  {
+   "id": "C-01",
+   "path": "capstones",
+   "slug": "c-01-acquisition-due-diligence-two-estates-one-target",
+   "title": "Acquisition due diligence: two estates, one target",
+   "start": [
+    "acquired-insurer.xlsx"
+   ],
+   "answers": [],
+   "produces": "Two current states, the overlaps and a combined target",
+   "phase": 10
+  },
+  {
+   "id": "C-02",
+   "path": "capstones",
+   "slug": "c-02-application-rationalisation-board-pack",
+   "title": "Application rationalisation board pack",
+   "start": [
+    "protea-portfolio.xlsx"
+   ],
+   "answers": [],
+   "produces": "A board-ready pack",
+   "phase": 10
+  },
+  {
+   "id": "C-03",
+   "path": "capstones",
+   "slug": "c-03-regulatory-change-from-start-to-finish",
+   "title": "Regulatory change from start to finish",
+   "start": [
+    "obligations.xlsx"
+   ],
+   "answers": [],
+   "produces": "A compliance programme",
+   "phase": 10
+  },
+  {
+   "id": "C-04",
+   "path": "capstones",
+   "slug": "c-04-establish-the-ea-capability",
+   "title": "Establish the EA capability",
+   "start": [],
+   "answers": [],
+   "produces": "An EA capability set up from Preliminary",
+   "phase": 10
+  }
+ ]
+}
