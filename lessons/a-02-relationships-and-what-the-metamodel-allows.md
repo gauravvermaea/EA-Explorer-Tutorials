@@ -18,13 +18,16 @@ Load a file in which every row but one has a mistake, read why EA Explorer refus
 1. Open **Protea Claims (as-is)**, **Import and export**, and upload **bad-rows.xlsx**. Do not load it yet.
 2. Read the preview. One row is new; the others are problems. Open each problem row and read the reason EA Explorer gives.
 3. Write each reason in **a-02-questions.xlsx**, in your own words, with how you would put it right.
-4. Put one right on screen: open the row **Retiring soon**, **Correct**, choose a lifecycle from the list, and **Save and check again**.
+4. Put one right on screen: open the row **Retiring soon**, **Correct**, write its retirement date as a date (for example
+   **2027-06-30**), and **Save and check again**.
 5. Put the rest right the same way, or delete the row (the relationship to a target that does not exist, the row with no name).
 6. When no problem is left, load the rows and commit: **A-02: the corrected rows**.
 
 ## Check your work
 
-Compare your reasons with **a-02-answers.xlsx**. Every kind of refusal you met here is one you will meet in real files: a value not in a list, text where a number belongs, a missing name, an end that does not exist, a relationship type that does not exist.
+Compare your reasons with **a-02-answers.xlsx**. Every kind of refusal you met here is one you will meet in real files: a date that is not a date, text where a number belongs, a missing name, an end that does not exist, a relationship type that does not exist.
+
+A value that is not in a pick list is different: it is a warning, not a problem. The row still loads, and the preview says which value to check.
 
 ## If something goes wrong
 

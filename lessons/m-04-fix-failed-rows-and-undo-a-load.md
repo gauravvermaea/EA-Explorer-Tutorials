@@ -16,8 +16,10 @@ Load a file with broken rows, correct one on screen, load, and then take the who
 ## Steps
 
 1. Open **Protea Insurance (tutorials)**, **Import and export**, and upload **broken-load.xlsx**.
-2. Read the preview: **Claims Archive** has a lifecycle not in the list, **Claims Dashboard** a criticality that is not a number; **Claims Reports** is correct.
-3. Open **Claims Archive**'s row, **Correct**, choose **Phase Out**, **Save and check again**. Do the same for **Claims Dashboard**: criticality **3**.
+2. Read the preview: **Claims Archive** has a go-live date that is not a date (31/12/2019), **Claims Dashboard** a
+   criticality that is not a number; **Claims Reports** is correct.
+3. Open **Claims Archive**'s row, **Correct**, write its go-live date as **2019-12-31**, **Save and check again**. Do the same
+   for **Claims Dashboard**: criticality **3**.
 4. Load and commit.
 5. Now take it back: open **Import and export**, its loads, the load, **Undo**.
 6. Check the three applications are gone.
