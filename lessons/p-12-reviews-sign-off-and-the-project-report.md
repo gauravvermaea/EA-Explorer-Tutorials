@@ -32,4 +32,4 @@ The report shows the signed-off deliverables, and the PDF is saved.
 
 ## What next
 
-You have finished the Project lead path. To read more: [[send-a-sign-off-link]], [[approve-a-deliverable]], [[record-a-sign-off]], [[see-the-project-report]].
+P-13 makes an architecture trade-off and signs it off. To read more: [[send-a-sign-off-link]], [[approve-a-deliverable]], [[record-a-sign-off]], [[see-the-project-report]].

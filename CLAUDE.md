@@ -6,7 +6,7 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 
 ## What is here
 
-- `catalogue.json`: the 14 paths and their 80 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
+- `catalogue.json`: the 14 paths and their 82 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
 - `lessons/<slug>.md`: one lesson each (front matter id, title, summary; then What you will do, Before you start, Steps,
   Check your work, If something goes wrong, What next). `lessons/README.md` says how a lesson is written;
   `lessons/_finding-your-way.md` starts every lesson.
@@ -23,6 +23,11 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 - Each release tags this repository `v<version>` before the website is built, so the downloads point at that release's
   files (the release script, `work/release-<version>.ps1` in the code repository).
 - The owner (Gaurav Verma) runs git; Claude writes the files. Lessons use CRLF line ends.
+
+## State (23 Dec 2026)
+
+- 82 lessons: P-13 (an architecture trade-off, D1263) and S-08 (the TOGAF and ArchiMate books and reference material in the
+  Reference library, D1269) added; C-04 tells the EA capability project's twelve key questions (D1262, D1268) (D1270).
 
 ## State (15 Dec 2026)
 

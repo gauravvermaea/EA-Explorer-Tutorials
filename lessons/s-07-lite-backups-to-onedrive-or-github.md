@@ -31,4 +31,4 @@ The backup folder holds today's backup, and the cloud service shows it as synced
 
 ## What next
 
-You have finished the System administrator path. To read more: [[back-up-now]].
+S-08 keeps the standards and reference material in the library. To read more: [[back-up-now]].

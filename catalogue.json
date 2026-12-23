@@ -1,5 +1,5 @@
 {
- "about": "The EA Explorer tutorials: 14 paths, 80 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
+ "about": "The EA Explorer tutorials: 14 paths, 82 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
  "phases": {
   "1": "The overall structure: this catalogue, the repository and the Tutorials section of the website",
   "2": "Foundation",
@@ -596,6 +596,16 @@
    "phase": 5
   },
   {
+   "id": "P-13",
+   "path": "project-lead",
+   "slug": "p-13-make-an-architecture-trade-off",
+   "title": "Make an architecture trade-off and sign it off",
+   "start": [],
+   "answers": [],
+   "produces": "A trade-off decided and sent for sign-off, with its decision record",
+   "phase": 5
+  },
+  {
    "id": "R-01",
    "path": "portfolio",
    "slug": "r-01-load-the-application-portfolio",
@@ -1005,6 +1015,17 @@
    "answers": [],
    "produces": "Lite backed up off the computer",
    "phase": 9
+  },
+  {
+   "id": "S-08",
+   "path": "system-admin",
+   "slug": "s-08-keep-the-standards-and-reference-material",
+   "title": "Keep the standards and reference material in the library",
+   "start": [],
+   "answers": [],
+   "produces": "The books and reference material in the Reference library, found by search",
+   "phase": 9,
+   "lab": "uploading to the Reference library needs the Super Admin role, which the Lab does not give"
   },
   {
    "id": "X-01",
