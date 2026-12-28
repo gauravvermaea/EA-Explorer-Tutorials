@@ -1,5 +1,5 @@
 {
- "about": "The EA Explorer tutorials: 14 paths, 84 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
+ "about": "The EA Explorer tutorials: 15 paths, 88 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
  "phases": {
   "1": "The overall structure: this catalogue, the repository and the Tutorials section of the website",
   "2": "Foundation",
@@ -132,6 +132,19 @@
    ],
    "summary": "Extend the metamodel, bring data in through deliveries, fix and undo loads, publish and version models, use industry packs.",
    "phase": 8
+  },
+  {
+   "id": "industry-packs",
+   "letter": "I",
+   "title": "Industry packs",
+   "for": "Architects and model administrators who start from an industry pack",
+   "roles": [
+    "user",
+    "model-admin",
+    "industry-modeller"
+   ],
+   "summary": "Find and read an industry pack, open its reference model, bring a model in as a package, and make the reference model your own: the HR starter pack and its worked example, Soetdoring Group.",
+   "phase": 10
   },
   {
    "id": "system-admin",
@@ -967,6 +980,54 @@
    "produces": "Your own type allowed to serve a process and drawn in draw.io with its lines, committed",
    "phase": 8,
    "added": "2026-12-27"
+  },
+  {
+   "id": "I-01",
+   "path": "industry-packs",
+   "slug": "i-01-find-and-read-an-industry-pack",
+   "title": "Find and read an industry pack",
+   "start": [],
+   "answers": [],
+   "produces": "The HR starter pack installed from GitHub, and its read me and worked-example workbook read",
+   "phase": 10,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "I-02",
+   "path": "industry-packs",
+   "slug": "i-02-open-the-reference-model",
+   "title": "Open the reference model",
+   "start": [],
+   "answers": [],
+   "produces": "HR reference model (Soetdoring Group) read: its types, capabilities, applications and links",
+   "phase": 10,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "I-03",
+   "path": "industry-packs",
+   "slug": "i-03-upload-a-model-package",
+   "title": "Upload a model package",
+   "start": [
+    "i-03-soetdoring-hr.zip"
+   ],
+   "answers": [],
+   "produces": "Soetdoring HR (uploaded): the reference model brought in from a package, 228 entities and 168 relationships",
+   "phase": 10,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "I-04",
+   "path": "industry-packs",
+   "slug": "i-04-make-the-reference-model-yours",
+   "title": "Make the reference model yours",
+   "start": [
+    "i-04-protea-people-capabilities.xlsx"
+   ],
+   "answers": [],
+   "produces": "Protea People: the reference model copied with its data, five capabilities of Protea's own added, committed and compared",
+   "phase": 10,
+   "added": "2026-12-28"
   },
   {
    "id": "S-01",
