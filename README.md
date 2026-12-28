@@ -8,6 +8,8 @@ data, with starting files to load from Excel and answers to check your work agai
 [gauravvermaea.github.io/EA-Explorer/tutorials](https://gauravvermaea.github.io/EA-Explorer/tutorials/index.html).
 They are also inside EA Explorer, under Help > Documentation > Tutorials.
 
+New to EA Explorer? Watch the 30-minute demo first: [youtu.be/N18JiQhTgUY](https://youtu.be/N18JiQhTgUY).
+
 This repository holds the tutorials themselves, kept apart from the EA Explorer code so that cloning EA Explorer
 does not bring them.
 
