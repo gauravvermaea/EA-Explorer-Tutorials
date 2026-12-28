@@ -954,7 +954,8 @@
    ],
    "answers": [],
    "produces": "Six claims channels pasted from Excel, one put right, committed",
-   "phase": 8
+   "phase": 8,
+   "added": "2026-12-27"
   },
   {
    "id": "M-08",
@@ -964,7 +965,8 @@
    "start": [],
    "answers": [],
    "produces": "Your own type allowed to serve a process and drawn in draw.io with its lines, committed",
-   "phase": 8
+   "phase": 8,
+   "added": "2026-12-27"
   },
   {
    "id": "S-01",
