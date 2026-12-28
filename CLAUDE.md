@@ -6,7 +6,7 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 
 ## What is here
 
-- `catalogue.json`: the 14 paths and their 82 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
+- `catalogue.json`: the 14 paths and their 84 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
 - `lessons/<slug>.md`: one lesson each (front matter id, title, summary; then What you will do, Before you start, Steps,
   Check your work, If something goes wrong, What next). `lessons/README.md` says how a lesson is written;
   `lessons/_finding-your-way.md` starts every lesson.
@@ -23,6 +23,12 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 - Each release tags this repository `v<version>` before the website is built, so the downloads point at that release's
   files (the release script, `work/release-<version>.ps1` in the code repository).
 - The owner (Gaurav Verma) runs git; Claude writes the files. Lessons use CRLF line ends.
+
+## State (27 Dec 2026)
+
+- 84 lessons: M-07 (enter data in the grid: paste from Excel, a refused value put right, filter, undo, commit) and M-08
+  (your own type on a drawing: a mapping, then the type's entities and lines in draw.io) added, with M-07's starting file;
+  the self-test's tutorials suite does both (eax/testing/tutorials_lessons.py, D1303).
 
 ## State (23 Dec 2026)
 

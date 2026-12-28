@@ -1,5 +1,5 @@
 {
- "about": "The EA Explorer tutorials: 14 paths, 82 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
+ "about": "The EA Explorer tutorials: 14 paths, 84 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
  "phases": {
   "1": "The overall structure: this catalogue, the repository and the Tutorials section of the website",
   "2": "Foundation",
@@ -942,6 +942,28 @@
    "start": [],
    "answers": [],
    "produces": "A reference model from an industry pack",
+   "phase": 8
+  },
+  {
+   "id": "M-07",
+   "path": "model-admin",
+   "slug": "m-07-enter-data-in-the-grid",
+   "title": "Enter data in the grid",
+   "start": [
+    "m-07-claims-channels.xlsx"
+   ],
+   "answers": [],
+   "produces": "Six claims channels pasted from Excel, one put right, committed",
+   "phase": 8
+  },
+  {
+   "id": "M-08",
+   "path": "model-admin",
+   "slug": "m-08-your-own-type-on-a-drawing",
+   "title": "Your own type on a drawing",
+   "start": [],
+   "answers": [],
+   "produces": "Your own type allowed to serve a process and drawn in draw.io with its lines, committed",
    "phase": 8
   },
   {
