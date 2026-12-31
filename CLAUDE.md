@@ -6,7 +6,7 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 
 ## What is here
 
-- `catalogue.json`: the 14 paths and their 84 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
+- `catalogue.json`: the 15 paths and their 90 tutorials, in order. A lesson is ready when `lessons/<slug>.md` exists.
 - `lessons/<slug>.md`: one lesson each (front matter id, title, summary; then What you will do, Before you start, Steps,
   Check your work, If something goes wrong, What next). `lessons/README.md` says how a lesson is written;
   `lessons/_finding-your-way.md` starts every lesson.
@@ -23,6 +23,13 @@ the code repository, cloned beside this one as `EA-Enterpise` (GitHub gauravverm
 - Each release tags this repository `v<version>` before the website is built, so the downloads point at that release's
   files (the release script, `work/release-<version>.ps1` in the code repository).
 - The owner (Gaurav Verma) runs git; Claude writes the files. Lessons use CRLF line ends.
+
+## State (31 Dec 2026)
+
+- 90 lessons: S-09 (day-to-day operations from the command line) and S-10 (day-to-day operations with Jenkins)
+  added (D1377). Every `eax <command>` a lesson names, with its options, must be a real command, and every Jenkins
+  pipeline and field S-10 names one Jenkins has: tests/test_d1377_tutorials_name_real_commands.py in the code
+  repository checks it. Manual test area 20 does S-09 and S-10 by hand; areas 16 to 19 follow S-01, S-04 and S-05.
 
 ## State (27 Dec 2026)
 

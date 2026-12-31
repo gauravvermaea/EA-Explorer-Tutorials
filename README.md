@@ -20,19 +20,20 @@ does not bring them.
 | F Foundation | Everyone new to EA Explorer | 7 |
 | N ArchiMate in EA Explorer | Architects and analysts | 6 |
 | A Architect | Practising architects | 8 |
-| P Project lead and the TOGAF ADM | Architecture office and project leads | 12 |
+| P Project lead and the TOGAF ADM | Architecture office and project leads | 13 |
 | R Portfolio and rationalisation | Portfolio managers and architects | 7 |
 | T Technology | Technology and infrastructure architects | 3 |
 | B Business and strategy | Business and strategy architects | 6 |
 | D Data | Data architects and data owners | 3 |
 | K Risk and compliance | Risk, security and compliance architects | 3 |
-| M Model administrator | Model administrators | 6 |
-| S System administrator | System administrators | 7 |
+| M Model administrator | Model administrators | 8 |
+| I Industry packs | Architects and model administrators who start from an industry pack | 4 |
+| S System administrator | System administrators | 10 |
 | X Developer | Developers and platform developers | 6 |
 | E Executive | Executives and sponsors | 2 |
 | C Capstones | Anyone who has finished a path | 4 |
 
-80 tutorials in all, written in phases: `catalogue.json` lists every one, and a tutorial is ready when its lesson is in
+90 tutorials in all, written in phases: `catalogue.json` lists every one, and a tutorial is ready when its lesson is in
 `lessons/`.
 
 ## What is here

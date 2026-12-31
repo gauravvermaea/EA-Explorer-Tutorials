@@ -1,5 +1,5 @@
 {
- "about": "The EA Explorer tutorials: 15 paths, 88 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
+ "about": "The EA Explorer tutorials: 15 paths, 90 tutorials, written in 10 phases (EA Explorer decision D1127). A tutorial is ready when lessons/<slug>.md exists; its files are in files/<id>/ and its path's workbook in workbooks/.",
  "phases": {
   "1": "The overall structure: this catalogue, the repository and the Tutorials section of the website",
   "2": "Foundation",
@@ -1111,6 +1111,30 @@
    "produces": "The books and reference material in the Reference library, found by search",
    "phase": 9,
    "lab": "uploading to the Reference library needs the Super Admin role, which the Lab does not give"
+  },
+  {
+   "id": "S-09",
+   "path": "system-admin",
+   "slug": "s-09-day-to-day-operations-from-the-command-line",
+   "title": "Day-to-day operations from the command line",
+   "start": [],
+   "answers": [],
+   "produces": "A day of looking after EA Explorer from the command line: its status, a checked backup, an administrator back in, a stop and a start with nothing lost",
+   "phase": 9,
+   "added": "2026-12-31",
+   "lab": "the Lab has no command window on the machine: eax runs on your own installation"
+  },
+  {
+   "id": "S-10",
+   "path": "system-admin",
+   "slug": "s-10-day-to-day-operations-with-jenkins",
+   "title": "Day-to-day operations with Jenkins",
+   "start": [],
+   "answers": [],
+   "produces": "The everyday eax work run from Jenkins' pipelines: the status, a backup and its check, the smoke test, a restart and an administrator back in",
+   "phase": 9,
+   "added": "2026-12-31",
+   "lab": "Jenkins is not in the Lab"
   },
   {
    "id": "X-01",
