@@ -6,7 +6,7 @@ summary: Allow your own type to relate to a built-in one, then draw its entities
 
 ## What you will do
 
-Use a type you made yourself in a drawn view, the same as any ArchiMate type: allow **Claims Channel** to serve a business process, place the channels and the process **Lodge Claim** on a drawing in draw.io, draw the lines between them, and commit them to the model.
+Use a type you made yourself in a drawn view, the same as any ArchiMate type: allow **Claims Channel** to serve a process, place the channels and the process **Lodge Claim** on a drawing in draw.io, draw the lines between them, and commit them to the model.
 
 ## Before you start
 
@@ -17,7 +17,7 @@ Use a type you made yourself in a drawn view, the same as any ArchiMate type: al
 ## Steps
 
 1. Open **Model Admin > Metamodel drafts**, **New metamodel draft**. Name it **Claims channels on drawings** and pick the model **Protea ArchiMate practice**.
-2. Open its **Metamodel > Types** and the type **Claims Channel**. Under the type's allowed relationships, press **+ Mapping**: the relationship type **Serving**, from **Claims Channel** to **Business Process**. **Save**. The page now lists **serves Business Process** under **From Claims Channel to other types**.
+2. Open its **Metamodel > Types** and the type **Claims Channel**. Under the type's allowed relationships, press **+ Mapping**: the relationship type **Serving**, from **Claims Channel** to **Process**. **Save**. The page now lists **serves Process** under **From Claims Channel to other types**.
 3. Back in the draft, **Send for review**. Then review it yourself (on a shared installation, another Model Admin would): **Model Admin > Metamodel drafts**, open it, read the summary, **Accept the metamodel changes**.
 4. Open the model's **Views** and, under **Drawn views**, press **+ New drawn view**. Name it **How claims come in** and press **Create and open**. The drawing opens in a tab of its own, with draw.io inside it.
 5. Look at the shapes on the left: the types are grouped by domain, and **Claims Channel** is under **Business**, with your own types after the ArchiMate ones.
@@ -33,7 +33,7 @@ The drawn view **How claims come in** shows three channels, each with a **Servin
 
 ## If something goes wrong
 
-- **No line can be drawn, or Serving is not offered.** The draft is not accepted, or the mapping goes the other way. Open **Metamodel > Types**, **Claims Channel**, and check that it lists **serves Business Process**; then close the drawing and open it again.
+- **No line can be drawn, or Serving is not offered.** The draft is not accepted, or the mapping goes the other way. Open **Metamodel > Types**, **Claims Channel**, and check that it lists **serves Process**; then close the drawing and open it again.
 - **Claims Channel is not among the shapes.** The drawing was open before the draft was accepted. Close its tab and open the view again.
 - **Lodge Claim is not found.** N-02 is not loaded in this model. Load **protea-business.xlsx** (N-02) first.
 - **A message says only the model's committers make entities on a drawing.** You dropped a type from the shapes on the left, which makes a new entity. Place the entities that exist from **Find in the model** instead.
